@@ -7,7 +7,7 @@ module "sandbox" {
     ManagedOrganizationalUnit = "darojas-core-ou"
     SSOUserEmail              = "sandbox+test@mail.com"
     SSOUserFirstName          = "Sandbox"
-    SSOUserLastName           = "AFT"
+    SSOUserLastName           = "testing"
   }
 
   account_tags = {
@@ -23,5 +23,5 @@ module "sandbox" {
     group = "non-prod"
   }
 
-  account_customizations_name = "sandbox"
+  account_customizations_name = "sandbox-testin"
 }
