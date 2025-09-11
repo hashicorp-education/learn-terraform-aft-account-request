@@ -2,10 +2,10 @@ module "sandbox" {
   source = "./modules/aft-account-request"
 
   control_tower_parameters = {
-    AccountEmail              = "sandbox+test@mail.com"
-    AccountName               = "sandbox-testin"
+    AccountEmail              = "sandbox+miracle@mail.com"
+    AccountName               = "sandbox-testing"
     ManagedOrganizationalUnit = "darojas-core-ou"
-    SSOUserEmail              = "sandbox+test@mail.com"
+    SSOUserEmail              = "sandbox+miracle@mail.com"
     SSOUserFirstName          = "Sandbox"
     SSOUserLastName           = "testing"
   }
@@ -23,5 +23,5 @@ module "sandbox" {
     group = "non-prod"
   }
 
-  account_customizations_name = "sandbox-testin"
+  account_customizations_name = "sandbox-testing"
 }
