@@ -2,12 +2,12 @@ module "account_request_01" {
   source = "./modules/aft-account-request"
 
   control_tower_parameters = {
-    AccountEmail              = "non-prod+testing@mail.com"
-    AccountName               = "non-prod-testing"
+    AccountEmail              = "sbx+testing@mail.com"
+    AccountName               = "sandbox"
     ManagedOrganizationalUnit = "aft-ou"
-    SSOUserEmail              = "non-prod+miracle@mail.com"
-    SSOUserFirstName          = "non-prod"
-    SSOUserLastName           = "testing"
+    SSOUserEmail              = "sbx+testing@mail.com"
+    SSOUserFirstName          = "sandbox"
+    SSOUserLastName           = "box"
   }
 
   account_tags = {
