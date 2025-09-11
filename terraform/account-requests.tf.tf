@@ -4,7 +4,7 @@ module "account_request_01" {
   control_tower_parameters = {
     AccountEmail              = "sbx+testing@mail.com"
     AccountName               = "sandbox"
-    ManagedOrganizationalUnit = "aft-ou"
+    ManagedOrganizationalUnit = "aft-ou (ou-rnwe-9nsxx8yi)"
     SSOUserEmail              = "sbx+testing@mail.com"
     SSOUserFirstName          = "sandbox"
     SSOUserLastName           = "box"
