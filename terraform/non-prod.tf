@@ -1,12 +1,12 @@
-module "non-prod" {
+module "non-production" {
   source = "./modules/aft-account-request"
 
   control_tower_parameters = {
-    AccountEmail              = "non-prod+testing@mail.com"
+    AccountEmail              = "non-123+testing@mail.com"
     AccountName               = "nonprod"
     ManagedOrganizationalUnit = "aft-ou (ou-rnwe-9nsxx8yi)"
-    SSOUserEmail              = "non-prod+testing@mail.com"
-    SSOUserFirstName          = "nonprod"
+    SSOUserEmail              = "non-prod123+testing@mail.com"
+    SSOUserFirstName          = "nonprod123"
     SSOUserLastName           = "AFT"
   }
 
