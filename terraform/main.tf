@@ -2,12 +2,12 @@ module "sandbox" {
   source = "./modules/aft-account-request"
 
   control_tower_parameters = {
-    AccountEmail              = "<ACCOUNT EMAIL>"
-    AccountName               = "sandbox-aft"
+    AccountEmail              = "raja.assaf@factset.com"
+    AccountName               = "raja-test-aft"
     ManagedOrganizationalUnit = "Learn AFT"
-    SSOUserEmail              = "<SSO EMAIL>"
-    SSOUserFirstName          = "Sandbox"
-    SSOUserLastName           = "AFT"
+    SSOUserEmail              = "aft-test@factset.com" # DO NOT CHANGE
+    SSOUserFirstName          = "AWS control tower" # DO NOT CHANGE
+    SSOUserLastName           = "admin" # DO NOT CHANGE
   }
 
   account_tags = {
